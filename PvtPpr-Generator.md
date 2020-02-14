@@ -1,6 +1,6 @@
 # Welcome to the PvtPpr-Generator wiki!
 
-## The PvtPpr Generator is an easy way to craft a PvtPpr [Private Paper] for anyone by anyone.
+## The PvtPpr Generator is an easy way to craft a PvtPpr [Private Paper] for anyone by anyone. To read the PvtPpr Whitepaper, you may [Click here!](https://github.com/DigiMancer3D/PvtPpr-Generator.wiki.git)
 
 The generator can be used online or offline (offline if you encode the final result on your own, offline).
 
@@ -11,5 +11,3 @@ With this Generator, the 3Jokers (creators and idealists behind PvtPpr) hope to 
 When PvtPpr was thought of it was to help anyone spread and sell their information & now you can.
 
 PvtPpr Generator was crafted by 3Douglas B. Pihl through [IttyBittySite (IBS)](https://itty.bitty.site)
-
-
