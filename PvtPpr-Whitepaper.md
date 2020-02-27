@@ -5,7 +5,7 @@
  <label><hr><h5 align="center"><sub>If you liked this PvtPpr please consider donating to the author, <span id="authname">3 Jokers</span> by using the crypto-addresses below. Thank you.</sub><br><sub><span align="left"><b>₿://<i><span id="btcaddy">&nbsp; 3 Jokers' $BTC Addresses: &nbsp;<br><br>3G: 334TGc6FhMwVkwWo3gtSpG52PWaSb3wJD8<br><br>E-T: 18i9n8tzQF73qDgJ1ZTogZHneKe6H4A4Un<br><br>3D: 31saqmrKAUdLr6Ta3CYzXsYpzqELsJ5etJ<br></span></i></b></span> &nbsp; <b><span align="right">Ł://<i><span id="ltcaddy">---------------------------------</span></i></span></b></sub></h5><hr></label>
  <div align="center" style="align:center;left:50;right:50;"><label><h5><span style="align:left; left:0; margin-right:2.5vw;" align="left">Make&nbsp;your&nbsp;own&nbsp;<span id="DFCabinet" style="text-decoration:none;"><a href="https://3dd.in/ppgen" target="_blank">PvtPpr Generator</a></span><sup><sup>2019</sup></sup></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span id="prev" style="margin-top:-1.5px;margin-bottom:1.5px; margin-left:2.5vw; right:0; align:right;" align="right"><a href="http://zevil.qr.ai" target="_blank" style="border: 0.01vw solid silver; background-color:orange; color:black; box-shadow: 1.2px 1.2px #ddccdd; text-decoration:none;" alt="Go Back a Ppr!" label="Go Back!">Previous Paper</a></span></h5></label></div><br>
 <hr>
-<h2><a href="3dd.in/PvtPpr-Whitepaper" target="_blank"><b><i>View the Whitepaper made with PvtPpr Generator</b></i></a>
+<h2>
  <hr><span style="opacity:0.53;color:grey;" align="left"> 
   <br><span onclick="alalert()">PvtPpr. 2018-2019 <br> Private Paper 2018-2019</span> <br>
 <span id="footen" onclick="this.style.display='none'; document.getElementById('footsp').style.display='block';">A Thought Child of the 3 Jokers</span>
