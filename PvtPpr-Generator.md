@@ -1,6 +1,6 @@
 # Welcome to the PvtPpr-Generator wiki!
 
-## The PvtPpr Generator is an easy way to craft a PvtPpr [Private Paper] for anyone by anyone. To read the PvtPpr Whitepaper, you may [Click here!](https://github.com/DigiMancer3D/PvtPpr-Generator.wiki.git)
+## The PvtPpr Generator is an easy way to craft a PvtPpr [Private Paper] for anyone by anyone. To read the PvtPpr Whitepaper, you may [Click here!](https://github.com/DigiMancer3D/PvtPpr-Generator/wiki/PvtPpr-Whitepaper)
 
 The generator can be used online or offline (offline if you encode the final result on your own, offline).
 
